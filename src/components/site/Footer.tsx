@@ -76,7 +76,6 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-7xl px-4 py-6 flex flex-wrap items-center justify-between gap-2 text-xs text-cream/60">
           <div>© {new Date().getFullYear()} Brilliant Higher Secondary School · All rights reserved.</div>
-          <div>Designed with Mahakal Web Technologies</div>
         </div>
       </div>
     </footer>

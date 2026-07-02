@@ -4,19 +4,24 @@ import { Reveal } from "./Reveal";
 
 const items = [
   {
-    name: "Sarveshwar D.",
+    name: "Anjali Verma",
     role: "Parent",
-    text: "We are really pleased for our kid to be a student of Brilliant School, Indore. As parents we highly appreciate the way educational classes and extra activities are going forward. The teachers put full efforts with dedication — we can see the growth in our child.",
+    text: "Brilliant feels like family. My daughter walks in excited every morning — that says everything.",
   },
   {
-    name: "Priya M.",
-    role: "Parent · Class VI",
-    text: "The Montessori section is warm and thoughtful. My daughter walks in smiling every single morning. The transport is punctual and the teachers are always reachable.",
+    name: "Rohan Sharma",
+    role: "Alumnus, 2019",
+    text: "The teachers pushed me to think, not just memorise. I carry that mindset into engineering college today.",
   },
   {
-    name: "Rakesh J.",
-    role: "Parent · Class XI Science",
-    text: "The Science stream faculty is genuinely committed. Regular tests, personal doubt-clearing and a working biology lab — everything a parent hopes for.",
+    name: "Priya Nair",
+    role: "Parent",
+    text: "Discipline with warmth. Modern facilities with old-school values. A rare combination in Indore.",
+  },
+  {
+    name: "Aditya Rao",
+    role: "Student, XII Science",
+    text: "From smart classrooms to the biology lab, everything supports how I actually learn best.",
   },
 ];
 

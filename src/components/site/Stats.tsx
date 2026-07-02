@@ -1,10 +1,10 @@
 import { useReveal, useCounter } from "@/hooks/use-reveal";
 
 const stats = [
-  { n: 10000, suffix: "+", label: "Alumni across India" },
-  { n: 1000, suffix: "+", label: "Current students" },
-  { n: 20, suffix: "", label: "School transport vehicles" },
-  { n: 60, suffix: "+", label: "Qualified teachers" },
+  { n: 50, suffix: "+", label: "Years of Excellence" },
+  { n: 2500, suffix: "+", label: "Happy Students" },
+  { n: 80, suffix: "+", label: "Qualified Teachers" },
+  { n: 98, suffix: "%", label: "Board Success Rate" },
 ];
 
 function Stat({ n, suffix, label }: { n: number; suffix: string; label: string }) {

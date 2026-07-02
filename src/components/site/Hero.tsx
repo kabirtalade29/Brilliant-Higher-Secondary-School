@@ -31,8 +31,8 @@ export function Hero({ onApply }: { onApply: () => void }) {
           <Reveal delay={200}>
             <p className="mt-6 text-base sm:text-lg text-muted-foreground max-w-xl">
               A co-educational, English-medium MP Board school in the heart of Indore.
-              From Nursery to Class XII — with Science, Commerce and IR streams,
-              smart classrooms, a working biology lab, martial arts and more.
+              From Nursery to Class XII — with Science, Commerce and IP streams,
+              smart classrooms, a working biology lab, martial arts and a genuine 1:1 focus on every learner.
             </p>
           </Reveal>
 
@@ -42,32 +42,32 @@ export function Hero({ onApply }: { onApply: () => void }) {
                 onClick={onApply}
                 className="group inline-flex items-center gap-2 rounded-full bg-brick text-primary-foreground px-7 py-3.5 font-semibold shadow-lg shadow-brick/20 hover:shadow-xl hover:-translate-y-0.5 transition"
               >
-                Apply Now
+                Enquire about admission
                 <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition" />
               </button>
               <a
-                href="#campus"
+                href="#academics"
                 className="inline-flex items-center gap-2 rounded-full border border-foreground/20 bg-cream px-7 py-3.5 font-semibold hover:bg-cream-deep transition"
               >
                 <Play className="h-4 w-4 text-forest" />
-                Explore Campus
+                Explore academics
               </a>
             </div>
           </Reveal>
 
           <Reveal delay={400}>
-            <div className="mt-10 flex flex-wrap items-center gap-6 text-sm text-muted-foreground">
-              <div className="flex -space-x-3">
-                {[1, 2, 3, 4].map((i) => (
-                  <div
-                    key={i}
-                    className="h-9 w-9 rounded-full border-2 border-cream bg-gradient-to-br from-brick to-forest"
-                  />
-                ))}
+            <div className="mt-12 grid grid-cols-3 gap-4 border-t border-border/60 pt-8 max-w-md">
+              <div>
+                <div className="font-display text-2xl sm:text-3xl font-black text-brick">Nursery–XII</div>
+                <div className="text-xs text-muted-foreground mt-0.5">All grades</div>
               </div>
               <div>
-                <div className="font-semibold text-foreground">Trusted by 1,000+ families</div>
-                <div>Indore's community school since 1998</div>
+                <div className="font-display text-2xl sm:text-3xl font-black text-forest">1:1</div>
+                <div className="text-xs text-muted-foreground mt-0.5">Student focus</div>
+              </div>
+              <div>
+                <div className="font-display text-2xl sm:text-3xl font-black text-brick">3</div>
+                <div className="text-xs text-muted-foreground mt-0.5">XI–XII streams</div>
               </div>
             </div>
           </Reveal>
@@ -86,12 +86,12 @@ export function Hero({ onApply }: { onApply: () => void }) {
 
             {/* floating cards */}
             <div className="absolute -left-2 sm:-left-10 top-8 rounded-2xl bg-cream shadow-xl border border-border px-4 py-3 animate-float">
-              <div className="text-xs text-muted-foreground">Est. 1998</div>
-              <div className="font-display font-bold text-lg">MP Board</div>
+              <div className="text-xs text-muted-foreground">Established 1973</div>
+              <div className="font-display font-bold text-base sm:text-lg text-brick">MP Board Affiliated</div>
             </div>
             <div className="absolute -right-2 sm:-right-4 bottom-10 rounded-2xl bg-forest text-secondary-foreground shadow-xl px-4 py-3 animate-float" style={{ animationDelay: "1s" }}>
-              <div className="text-[11px] opacity-80 uppercase tracking-wider">Streams</div>
-              <div className="font-display font-bold text-sm sm:text-base">Science · Commerce · IR</div>
+              <div className="text-[11px] opacity-80 uppercase tracking-wider">Now Enrolling</div>
+              <div className="font-display font-bold text-sm sm:text-base">Session 2026–27</div>
             </div>
           </div>
         </Reveal>

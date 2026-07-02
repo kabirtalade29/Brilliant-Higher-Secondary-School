@@ -4,16 +4,16 @@ import { MessageCircle, X, Send } from "lucide-react";
 type Msg = { role: "bot" | "user"; text: string };
 
 const faqs: { q: string[]; a: string }[] = [
-  { q: ["hi", "hello", "hey"], a: "Hello! 👋 I'm Brilly, the school assistant. Ask me about admissions, timings, fees or contact." },
-  { q: ["timing", "hour", "open", "close"], a: "Office hours: 9:30 AM – 5:30 PM (Mon–Sat). Full timings: Mon–Thu 9:00–21:00, Fri 8:00–21:00, Sat 10:00–15:00." },
-  { q: ["phone", "call", "contact", "number"], a: "You can call us at +91-731-409-2864 or email info@brilliantschool.in." },
-  { q: ["address", "location", "where"], a: "We're at 578, Khatiwala Tank, Indore, M.P. 452014." },
-  { q: ["admission", "apply", "enroll", "join"], a: "Admissions for 2026–27 are open with limited seats. Click 'Apply Now' at the top or say 'apply' — we'll get back within 24 hours." },
-  { q: ["class", "grade", "range", "nursery"], a: "We teach from Nursery to Class XII, with Science, Commerce and IR streams at higher secondary." },
-  { q: ["stream", "science", "commerce", "ir"], a: "At the +2 level we offer Science, Commerce and IR (Informatics) streams under the MP Board." },
-  { q: ["fee", "fees"], a: "Fees vary by class. Please call +91-731-409-2864 or submit an enquiry — our office will share the current fee structure." },
-  { q: ["transport", "bus"], a: "We run 20 school buses across Indore with trained staff and GPS tracking." },
-  { q: ["principal", "founder"], a: "Our leadership team would love to meet you — please book a campus visit via the Apply form." },
+  { q: ["hi", "hello", "hey"], a: "Hello! 👋 I'm Brilly, the school assistant. Ask me about admissions, timings, streams or contact." },
+  { q: ["timing", "hour", "open", "close"], a: "Office hours: Monday to Saturday · 9:30 AM – 5:30 PM." },
+  { q: ["phone", "call", "contact", "number"], a: "You can call us at +91-92440-92864 or email info@brilliantschool.net." },
+  { q: ["address", "location", "where"], a: "We're located at 578, Khatiwala Tank, Near Tower Square, Indore, Madhya Pradesh 452014." },
+  { q: ["admission", "apply", "enroll", "join"], a: "Admissions for 2026–27 are open with limited seats. Click 'Enquire about admission' or say 'apply' — our team will get back to you within 24 hours." },
+  { q: ["class", "grade", "range", "nursery"], a: "We teach from Nursery to Class XII, with Science, Commerce and IP streams at senior secondary level." },
+  { q: ["stream", "science", "commerce", "ip"], a: "At the +2 level (Class XI–XII) we offer Science, Commerce and IP (Informatics Practices) streams under the MP Board." },
+  { q: ["fee", "fees"], a: "Fees vary by class. Please call +91-92440-92864 or submit an enquiry — our admissions team will share the fee structure." },
+  { q: ["transport", "bus"], a: "We run a safe school bus fleet across Indore with trained staff." },
+  { q: ["principal", "founder"], a: "Our leadership team would love to meet you — please book a campus visit via the Enquiry form." },
 ];
 
 function reply(text: string): string {
@@ -43,14 +43,14 @@ export function Chatbot() {
     <>
       <button
         onClick={() => setOpen((v) => !v)}
-        className="fixed bottom-5 right-5 z-[70] h-14 w-14 grid place-items-center rounded-full bg-brick text-primary-foreground shadow-2xl hover:-translate-y-1 transition"
+        className="fixed bottom-5 right-24 z-[70] h-14 w-14 grid place-items-center rounded-full bg-brick text-primary-foreground shadow-2xl hover:-translate-y-1 transition"
         aria-label="Open chat"
       >
         {open ? <X /> : <MessageCircle />}
       </button>
 
       {open && (
-        <div className="fixed bottom-24 right-5 z-[70] w-[min(92vw,380px)] rounded-3xl bg-cream border border-border shadow-2xl overflow-hidden animate-in slide-in-from-bottom-4 fade-in">
+        <div className="fixed bottom-24 right-5 md:right-24 z-[70] w-[min(92vw,380px)] rounded-3xl bg-cream border border-border shadow-2xl overflow-hidden animate-in slide-in-from-bottom-4 fade-in">
           <div className="bg-brick text-primary-foreground p-4 flex items-center gap-3">
             <img
               src="/images/logo.png"
@@ -95,10 +95,10 @@ export function Chatbot() {
 
       {/* WhatsApp floating button */}
       <a
-        href="https://wa.me/917314092864"
+        href="https://wa.me/919244092864"
         target="_blank" rel="noreferrer"
         aria-label="WhatsApp us"
-        className="fixed bottom-5 left-5 z-[70] h-14 w-14 grid place-items-center rounded-full bg-forest text-secondary-foreground shadow-2xl hover:-translate-y-1 transition"
+        className="fixed bottom-5 right-5 z-[70] h-14 w-14 grid place-items-center rounded-full bg-forest text-secondary-foreground shadow-2xl hover:-translate-y-1 transition"
       >
         <svg viewBox="0 0 24 24" className="h-7 w-7" fill="currentColor" aria-hidden>
           <path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.7 6L0 24l6.2-1.6A11.9 11.9 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5ZM12 22c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 0 1 2 12c0-5.5 4.5-10 10-10s10 4.5 10 10-4.5 10-10 10Zm5.5-7.5c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.9-1.7-2.2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1 2.9 1.2 3.1c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.7.1.5-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4Z" />

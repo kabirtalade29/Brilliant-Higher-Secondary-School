@@ -6,7 +6,6 @@ const links = [
   { href: "#about", label: "About" },
   { href: "#academics", label: "Academics" },
   { href: "#campus", label: "Campus" },
-  { href: "#gallery", label: "Gallery" },
   { href: "#admissions", label: "Admissions" },
   { href: "#contact", label: "Contact" },
 ];
@@ -24,19 +23,31 @@ export function Navbar({ onApply }: { onApply: () => void }) {
 
   return (
     <header className="sticky top-0 z-50">
-      {/* Utility bar */}
-      <div className="bg-brick text-primary-foreground text-sm">
-        <div className="mx-auto max-w-7xl px-4 py-2 flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-5">
-            <a href="tel:+917314092864" className="flex items-center gap-2 hover:opacity-90">
-              <Phone className="h-3.5 w-3.5" /> +91-731-409-2864
-            </a>
-            <a href="mailto:info@brilliantschool.in" className="hidden sm:flex items-center gap-2 hover:opacity-90">
-              <Mail className="h-3.5 w-3.5" /> info@brilliantschool.in
-            </a>
+      {/* Utility marquee bar */}
+      <div className="bg-brick text-primary-foreground text-xs sm:text-sm py-2 overflow-hidden whitespace-nowrap relative select-none w-full border-b border-white/10">
+        <div className="flex w-max animate-marquee">
+          <div className="flex gap-8 whitespace-nowrap px-4">
+            <span>● Admissions Open 2026–2027</span>
+            <span>/</span>
+            <span>Nursery — Class XII</span>
+            <span>/</span>
+            <span>Science · Commerce · IP Streams for XI–XII</span>
+            <span>/</span>
+            <span>Limited Seats Available</span>
+            <span>/</span>
+            <span>Call +91 92440-92864</span>
           </div>
-          <div className="hidden md:block opacity-90">
-            Office Hours · Mon–Sat · 9:30 AM – 5:30 PM
+          {/* Duplicate for seamless loop */}
+          <div className="flex gap-8 whitespace-nowrap px-4">
+            <span>● Admissions Open 2026–2027</span>
+            <span>/</span>
+            <span>Nursery — Class XII</span>
+            <span>/</span>
+            <span>Science · Commerce · IP Streams for XI–XII</span>
+            <span>/</span>
+            <span>Limited Seats Available</span>
+            <span>/</span>
+            <span>Call +91 92440-92864</span>
           </div>
         </div>
       </div>
@@ -57,9 +68,9 @@ export function Navbar({ onApply }: { onApply: () => void }) {
               alt="Brilliant Higher Secondary School Logo"
               className="h-11 w-11 object-contain group-hover:scale-105 transition"
             />
-            <span className="leading-tight">
-              <span className="block font-display text-lg font-bold">Brilliant</span>
-              <span className="block text-[11px] uppercase tracking-widest text-muted-foreground">
+            <span className="leading-none">
+              <span className="block font-display text-[22px] font-black text-brick tracking-tight">Brilliant</span>
+              <span className="block text-[12px] font-semibold text-muted-foreground mt-1">
                 Higher Secondary School
               </span>
             </span>

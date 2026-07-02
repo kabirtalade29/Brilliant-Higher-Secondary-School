@@ -1,4 +1,4 @@
-import { MapPin, Phone, Clock, Instagram, Facebook, Youtube, GraduationCap } from "lucide-react";
+import { MapPin, Phone, Mail, Instagram, Facebook, Youtube } from "lucide-react";
 
 export function Footer() {
   return (
@@ -11,9 +11,11 @@ export function Footer() {
               alt="Brilliant Higher Secondary School Logo"
               className="h-11 w-11 object-contain bg-white/10 rounded-xl p-1"
             />
-            <div>
-              <div className="font-display font-bold text-lg">Brilliant</div>
-              <div className="text-[11px] uppercase tracking-widest text-cream/60">Higher Secondary School</div>
+            <div className="leading-none">
+              <span className="block font-display text-[22px] font-black text-brick tracking-tight">Brilliant</span>
+              <span className="block text-[12px] font-semibold text-cream/65 mt-1">
+                Higher Secondary School
+              </span>
             </div>
           </div>
           <p className="mt-6 text-sm text-cream/70 leading-relaxed">
@@ -46,7 +48,7 @@ export function Footer() {
             <li>Class VI – Class X</li>
             <li>Class XI–XII · Science</li>
             <li>Class XI–XII · Commerce</li>
-            <li>Class XI–XII · IR</li>
+            <li>Class XI–XII · IP</li>
           </ul>
         </div>
 
@@ -59,15 +61,11 @@ export function Footer() {
             </li>
             <li className="flex gap-3">
               <Phone className="h-4 w-4 mt-0.5 text-brick shrink-0" />
-              <a href="tel:+917314092864" className="hover:text-cream">+91-731-409-2864</a>
+              <a href="tel:+919244092864" className="hover:text-cream">+91 92440-92864</a>
             </li>
             <li className="flex gap-3">
-              <Clock className="h-4 w-4 mt-0.5 text-brick shrink-0" />
-              <span>
-                Mon–Thu: 9:00 – 21:00<br />
-                Fri: 8:00 – 21:00<br />
-                Sat: 10:00 – 15:00
-              </span>
+              <Mail className="h-4 w-4 mt-0.5 text-brick shrink-0" />
+              <a href="mailto:info@brilliantschool.net" className="hover:text-cream">info@brilliantschool.net</a>
             </li>
           </ul>
 
@@ -78,7 +76,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-7xl px-4 py-6 flex flex-wrap items-center justify-between gap-2 text-xs text-cream/60">
           <div>© {new Date().getFullYear()} Brilliant Higher Secondary School · All rights reserved.</div>
-          <div>Designed with care in Indore.</div>
+          <div>Designed with Mahakal Web Technologies</div>
         </div>
       </div>
     </footer>
